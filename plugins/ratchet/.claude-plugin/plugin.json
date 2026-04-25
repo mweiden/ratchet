@@ -1,0 +1,10 @@
+{
+  "name": "ratchet",
+  "description": "Autonomous optimization loop. Wraps any command that emits a numeric metric in a /ratchet skill that iteratively edits code, runs trials, and keeps changes that improve the metric.",
+  "version": "0.1.0",
+  "author": {
+    "name": "mweiden"
+  },
+  "license": "MIT",
+  "keywords": ["autoresearch", "optimization", "agent", "experiment"]
+}

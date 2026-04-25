@@ -1,0 +1,16 @@
+{
+  "name": "ratchet-marketplace",
+  "owner": {
+    "name": "mweiden"
+  },
+  "metadata": {
+    "description": "Generalized autoresearch — iterative optimization driven by an objective-emitting command"
+  },
+  "plugins": [
+    {
+      "name": "ratchet",
+      "source": "./plugins/ratchet",
+      "description": "/ratchet skill: autonomous optimization loop over any command that emits a numeric metric"
+    }
+  ]
+}
