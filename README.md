@@ -1,5 +1,7 @@
 # ratchet
 
+[![tests](https://github.com/mweiden/ratchet/actions/workflows/tests.yml/badge.svg)](https://github.com/mweiden/ratchet/actions/workflows/tests.yml)
+
 Generalized [autoresearch](https://github.com/karpathy/autoresearch) for Claude Code, packaged as an installable plugin.
 
 `/ratchet` wraps any command that emits a numeric metric in an autonomous optimization loop: Claude proposes a code change, Python runs trials, averages, decides whether the change improved the metric, and Claude either keeps or reverts. Repeat until a threshold is reached, the iteration cap is hit, or improvement plateaus.
